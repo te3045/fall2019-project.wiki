@@ -8,6 +8,7 @@ You can choose your own structure of the wiki. This is just a suggestion
 
 ## Review sessions
 ### System Requirements Review
+[Presentation](ssr_presentation.md)
 ### Critical Design Review
 ### System Integration Review
 ## Follow-up sessions
